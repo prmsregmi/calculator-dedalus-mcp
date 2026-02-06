@@ -1,0 +1,13 @@
+[project]
+name = "calculator-dedalus-mcp"
+version = "0.1.0"
+description = "Simple calculator MCP server using Dedalus framework"
+requires-python = ">=3.10"
+dependencies = [
+    "dedalus-mcp>=0.1.0",
+    "dedalus-labs>=0.1.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
